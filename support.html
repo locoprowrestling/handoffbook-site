@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handoffbook Support</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<header><a href="/">Handoffbook</a></header>
+<nav><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></nav>
+<h1>Support</h1>
+<p class="lede">Email <a href="mailto:locoprowrestling@gmail.com">locoprowrestling@gmail.com</a> with "Handoffbook" in the subject. Include your iOS version and which tool you connected.</p>
+<h2>Connecting a tool</h2>
+<ul>
+<li><strong>Notion.</strong> Create an internal integration at notion.so/profile/integrations, copy its secret, then share your Handoffbook page with the integration from the page's Connections menu. Paste the secret in the app.</li>
+<li><strong>Airtable.</strong> Create a personal access token at airtable.com/create/tokens with the scopes data.records:read and schema.bases:read, add your base under Access, and paste the token in the app.</li>
+<li><strong>Google Sheets.</strong> Sign in with Google, allow read-only access to Sheets, and paste the spreadsheet link. The first row of each tab must hold the column names.</li>
+<li><strong>Files.</strong> Pick a folder. Each subfolder of Markdown notes and each CSV file becomes a table.</li>
+</ul>
+<h2>The fix list</h2>
+<p>When a table or column is missing or renamed, Handoffbook shows a plain-language list of what to add or rename. Nothing is skipped silently. Required tables: Pets, Care Routines, Medications, Contacts, Home Access, Home Systems, Inventory, Maintenance. Required columns are Name everywhere and Species on Pets.</p>
+<h2>Write-back</h2>
+<p>Attaching a finished PDF to the record is off by default and asked about on every render. Notion needs the integration to have insert permission; Airtable needs the data.records:write scope and an attachment field named Handoff sheets. PDFs over 5 MiB are not attached.</p>
+<h2>Purchases</h2>
+<p>Handoffbook Pro is a one-time purchase. Use "Restore purchases" on the upgrade screen after reinstalling or on a family member's device. Refunds are handled by Apple at reportaproblem.apple.com.</p>
+<h2>Deleting data</h2>
+<p>Settings in the app offers "Forget this connection" and "Delete all local data". See the <a href="/privacy.html">privacy policy</a> for what each removes.</p>
+<footer>LoCo Pro Wrestling LLC, Longmont, Colorado.</footer>
+</main>
+</body>
+</html>
